@@ -1,0 +1,111 @@
+body {
+  font-family: Arial;
+  background: #f3f3f3;
+}
+
+.container {
+  width: 500px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+
+.feedback-form {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px #ccc;
+  margin-bottom: 40px;
+}
+
+.feedback-form label {
+  font-weight: bold;
+  display: block;
+  margin-top: 12px;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  width: 90%;
+  padding: 12px;
+  margin-top: 5px;
+  border: 1px solid #bbb;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.feedback-form textarea {
+  height: 120px;
+}
+
+.feedback-form button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: #1e73ff;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.feedback-form button:hover {
+  background: #0a57cb;
+}
+
+
+.stars {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.active-star {
+  color: gold;
+  cursor: pointer;
+}
+
+.inactive-star {
+  color: #ccc;
+  cursor: pointer;
+}
+
+
+.feedback-list .card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px #ccc;
+  margin-bottom: 20px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-header button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.rating-display {
+  margin: 8px 0;
+}
+
+.msg {
+  background: #f6f6f6;
+  padding: 10px;
+  border-radius: 10px;
+}
